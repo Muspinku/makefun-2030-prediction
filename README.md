@@ -18,4 +18,4 @@ Run it with:
 python3 -P -s main.py
 ```
 
-Bounty: https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1
+[Bounty page](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
